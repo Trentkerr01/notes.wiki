@@ -12,6 +12,8 @@
 ![image](https://github.com/user-attachments/assets/470db9c7-521c-44da-a9bb-61b5207e09a2)
 
 **TXT Record**
+![image](https://github.com/user-attachments/assets/d2164556-c442-4794-8c7e-7aaf19271d59)
+
 
 
 
