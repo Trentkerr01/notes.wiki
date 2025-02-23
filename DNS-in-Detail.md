@@ -9,6 +9,9 @@
 ![image](https://github.com/user-attachments/assets/a876cfe1-2021-4688-82b2-7edf3dd3db8d)
 
 **MX RECORD**
+![image](https://github.com/user-attachments/assets/470db9c7-521c-44da-a9bb-61b5207e09a2)
+
+**TXT Record**
 
 
 
