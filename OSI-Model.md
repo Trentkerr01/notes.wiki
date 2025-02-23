@@ -27,7 +27,26 @@
 ![image](https://github.com/user-attachments/assets/fb0a1176-24e1-4549-96f3-a94f507a3f6d)
 ![image](https://github.com/user-attachments/assets/95e80833-1a0f-4692-b763-c859251e6478)
 **UDP**
-
+![image](https://github.com/user-attachments/assets/3ed7918a-e153-4af7-8002-77dfec25abec)
 **ANSWERS**
+![image](https://github.com/user-attachments/assets/010bea25-90bc-447d-b81a-2d7452e81c4a)
+
+**LAYER 5**
+![image](https://github.com/user-attachments/assets/3aab7329-1f36-4d3c-abf5-c6977fe6c2ad)
+**ANSWERS**
+![image](https://github.com/user-attachments/assets/5fbda36d-55f3-4dc1-816a-bdb577cb7a14)
+
+
+**LAYER 6**
+![image](https://github.com/user-attachments/assets/57bc90c7-251b-4502-8e6b-a091df803cdc)
+**ANSWERS**
+![image](https://github.com/user-attachments/assets/2aeffdd9-6dbc-424e-898d-bafa2dbc3efd)
+
+**LAYER 7**
+![image](https://github.com/user-attachments/assets/49dbbe29-66c9-4af0-803d-4d71151d9d45)
+**ANSWERS**
+![image](https://github.com/user-attachments/assets/3bde1ae8-8beb-422b-a448-93cd8708d0de)
+
+
 
 
