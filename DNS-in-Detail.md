@@ -1,4 +1,5 @@
 **DNS TYPE**
+
 ![image](https://github.com/user-attachments/assets/638ad585-6937-4744-aafd-062a0e3152ae)
 
 **A Record**
